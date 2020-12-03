@@ -11,7 +11,7 @@ The primary design goals are:
 
 - It should have support for data collection like counting distances computed.
 
-- It should handle the caching of distances.
+- It should handle the caching of distances. See [[Caching|Caching]]
 
 - It should be able to use approximate distances.
 
